@@ -50,7 +50,13 @@ Copy the content of one of the three `.py` files into a new cell, then modify th
 VIDEO_URL = "https://www.youtube.com/watch?v=XXXXXXXXXXX"
 QUALITY   = "4k"        # best | 4k | 1080p | 720p | 480p | 360p | audio
 
+```
+
+![Creator Wave Portal Preview](ss.png)
 
 
-![Creator Wave Portal Preview](<img width="1908" height="897" alt="Screenshot 2026-12-12 100104" src="https://github.com/user-attachments/assets/2f9386ad-cea8-488d-8637-a667b3da01a4" />
-)
+
+
+
+
+
